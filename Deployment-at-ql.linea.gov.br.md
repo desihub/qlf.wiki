@@ -18,6 +18,12 @@ to [create a new build for QLF](https://github.com/desihub/qlf/blob/master/READM
 
 3. Run the docker image
 
+Verify that docker is running:
+
+```
+sudo systemctl status docker
+```
+
 Change to `quicklook` user at `ql.linea.gov.br`
 
 ```
