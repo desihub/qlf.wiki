@@ -29,7 +29,7 @@ and run the [latest docker image available](https://hub.docker.com/r/lineait/qlf
 ```  
     docker run -it -p 5006:5006 -p 8000:8000 lineait/qlf:v0.5
 ```
- `docker` will pull the `lineait/qlf:v0.5` image from Docker Hub and deploy it. The application will run at:
+ `docker` will pull the `lineait/qlf:v0.5` image from docker hub and deploy it. The application will run at:
    
 ``` 
     http://ql.linea.gov.br:8000
