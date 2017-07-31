@@ -21,22 +21,22 @@ to [create a new build for QLF](https://github.com/desihub/qlf/blob/master/READM
 Change to `quicklook` user at `ql.linea.gov.br`
 
 ```
- sudo su quicklook
+sudo su quicklook
 ```
 
 and run the [latest docker image available](https://hub.docker.com/r/lineait/qlf/). Suppose  it is tagged `v0.5`, then
 
 ```  
-    docker run -it -p 5006:5006 -p 8000:8000 lineait/qlf:v0.5
+docker run -it -p 5006:5006 -p 8000:8000 lineait/qlf:v0.5
 ```
  `docker` will pull the `lineait/qlf:v0.5` image from docker hub and deploy it. The application will run at:
    
 ``` 
-    http://ql.linea.gov.br:8000
+http://ql.linea.gov.br:8000
 ```
 
 To check the docker processes running use:
 
 ```
- docker ps -a
+docker ps -a
 ```
