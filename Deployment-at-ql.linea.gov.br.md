@@ -1,4 +1,3 @@
-# Deployment at `ql.linea.gov.br`
 
 `ql.linea.gov.br` is the testing server for QLF at [LIneA](https://www.linea.gov.br). Follow these instructions to deploy a new QLF build. QLF builds are pushed to [`lineait` docker hub account](https://hub.docker.com/r/lineait/qlf/) on demand as new features are implemented.
 
