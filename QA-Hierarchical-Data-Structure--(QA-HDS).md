@@ -102,6 +102,8 @@ for night in data['nights']:
                  for metric in stage['metrics']:
                      pass
 ```
+I'm pretty sure pandas has a better way to access the data, for instance look at `pandas.Panel(dict)` and `to_frame()` methods.
+
 
 For the online case, since we have just one night, one exposure and one camera its easy to access the data for a particular exposure or camera. 
 
