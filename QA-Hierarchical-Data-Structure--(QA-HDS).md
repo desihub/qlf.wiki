@@ -4,11 +4,11 @@ This is very preliminar and was not tested, but still it presents the idea. We e
 
 ## Motivation
 
-QLF must be compatible with the QA outputs produced by the Quick Look pipeline and the offline QA pipeline. We need a common data format that satisfies both pipelines and can be used by QLF.
+QLF must be compatible with the QA outputs produced by the Quick Look pipeline and the offline pipeline. We need a common data format that satisfies both pipelines and can be used by QLF.
 
 ## Considerations
 
-- The offline QA pipeline processes a large number of exposures over several nights and favors an hierarchical format merging all the results possibly into a single file.
+- The offline pipeline processes a large number of exposures over several nights and favors an hierarchical format merging all the results possibly into a single file.
 
 Example: [dc17a2_qa.json](http://portal.nersc.gov/project/desi/users/xavier/QA/dc17a2_qa.json)
 
