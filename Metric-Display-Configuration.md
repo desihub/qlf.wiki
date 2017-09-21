@@ -1,3 +1,4 @@
+
 ## Motivation
 
 - Want to control which metrics will be displayed, independently of the metrics present in the Quick Look output
@@ -7,7 +8,11 @@
 - Need to associate a metric with a diagnostic plot 
 - Want to group metrics by context for display purpose (e.g pre-processing, extraction)
 
-Format of the metric display configuration file. This file is used by the QA apps in QLF. Can be understood as another layer between the information Quick Look provides and the information we need for QA visualization.
+This file is used by the QA apps in QLF, it can be understood as an abstraction layer between the information that Quick Look provides and the information that QLF needs for QA visualization.
+
+## Format
+
+The format of the metric display configuration file in YAML representation:
 
 ```yaml
 BIAS:
