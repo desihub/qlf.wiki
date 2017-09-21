@@ -2,7 +2,7 @@
 
 `ICSLib.get_last_expid()` returns expid of the last observed exposure, observation date, program and flavor
 
-- Then we get the URI to transfer files to QLF local disk  (rsync?)
+- Then we get the URI to transfer files to QLF local disk  (using possibly `rsync`)
 
 `ICSLib.get_files(expid)` returns:
 
