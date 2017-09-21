@@ -27,7 +27,7 @@ The example below illustrates the proposed format of the QA HDS for one camera '
 
 If we use this format for both the online and offline pipelines QLF can ingest the results seamlessly.
 
-```
+```json
 {
   'nights': [
     {
@@ -79,11 +79,11 @@ If we use this format for both the online and offline pipelines QLF can ingest t
 }
 ```
 
-# Using the QA HDS
+## Using the QA HDS
 
-Iterating onver the file (not really useful)
+Iterating onver the data structure
 
-```
+```python
 import json
 
 with open('data.json') as f:    
@@ -108,10 +108,9 @@ exposures = [night['exposures'] for night in data.items() if night['night']=='20
 
 Look up for a specific expid in the QA HDS and return a list of cameras:
 
-```
+```python
 with open('data.json') as f:    
     data = json.load(f)
-
 
 night = None
 expid = 149
@@ -119,13 +118,13 @@ expid = 149
 for night in data.items():
     if expid in night['exposures]:
           night = night['night']
-
-cameras = night[night][expid].cameras
+if night:
+    cameras = night[night][expid].cameras
 ```
 
 [Search for a specific value](https://stackoverflow.com/questions/22162321/search-for-a-value-in-a-nested-dictionary-python) in the QA DHS and return the path for it.
 
-```
+```python
 def getpath(nested_dict, value, prepath=()):
     for k, v in nested_dict.items():
         path = prepath + (k,)
