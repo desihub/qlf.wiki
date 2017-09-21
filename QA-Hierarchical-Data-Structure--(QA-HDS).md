@@ -85,7 +85,7 @@ If we use this format for both the online and offline pipelines QLF can ingest t
 
 ## Using the QA HDS
 
-Iterating onver the data structure
+Iterating over the data structure
 
 For the offline case where we have several `nights`, `exposures` and `cameras` this can be more involved but below we present other ways to get data for especific `nights` or `exposures`.
 
