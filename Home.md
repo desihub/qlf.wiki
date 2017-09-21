@@ -1,5 +1,5 @@
 Welcome to the QLF wiki!
 
-Here you will find relevant documentation for QLF development.
+Here you''ll find relevant documentation for QLF development.
 
-Make sure you have access to other documentation like presentations in workshops, meetings and our [knowledge base](https://goo.gl/6EJKY7)
+Make sure you have access to other QLF documentation like presentations in workshops, meetings and to our [knowledge base](https://goo.gl/6EJKY7).
