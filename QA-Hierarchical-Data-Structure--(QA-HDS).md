@@ -103,7 +103,7 @@ for night in data['nights']:
                      pass
 ```
 
-For the online case, since we have just one night, one exposure and one camera its easy to access the data for that particular camera. 
+For the online case, since we have just one night, one exposure and one camera its easy to access the data for a particular exposure or camera. 
 
 ```python
 import json
