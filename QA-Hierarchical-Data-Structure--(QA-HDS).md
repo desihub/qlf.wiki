@@ -1,12 +1,12 @@
-# Disclaimer
+## Disclaimer
 
 This is very preliminar and the code presented was not tested, but still it presents the idea. We expect to iterate with the online and offline pipeline groups and converge to a final proposal.
 
-# Motivation
+## Motivation
 
 QLF must be compatible with the QA outputs produced by the Quick Look pipeline and the offline QA pipeline. We need a common data format that satisfies both pipelines and can be used by QLF.
 
-# Considerations
+## Considerations
 
 - The offline QA pipeline processes a large number of exposures over several nights and favors an hierarchical format merging all the results possibly into a single file.
 
@@ -22,8 +22,7 @@ Example: [qa-snr-r0-00000000.yaml](http://portal.nersc.gov/project/desi/users/go
 
 Despite the diferences between the offline and online cases, we can imagine a data format that can work for both and from which QLF can operate. 
 
-# QA hierarchical data structure (QA HDS)
-
+## Proposal
 The example below illustrates the proposed format of the QA HDS for one camera 'r0', from exposure '149', and night '20190907'. In this case we have just one element in the lists 'nights', 'exposures' and 'cameras', but extending this to store results for several cameras, several exposures and several nights is straightforward.   
 
 If we use this format for both the online and offline pipelines QLF can ingest the results seamlessly.
