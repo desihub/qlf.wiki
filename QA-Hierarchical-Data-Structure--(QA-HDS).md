@@ -27,7 +27,7 @@ The example below illustrates the proposed format of the QA HDS for one camera '
 
 If we use this format for both the online and offline pipelines QLF can ingest the results seamlessly.
 
-```json
+```javascript
 {
   'nights': [
     {
