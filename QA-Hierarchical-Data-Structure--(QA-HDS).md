@@ -99,7 +99,9 @@ for night in data['nights']:
 
 Look up for a specific night in the QA HDS and return a list of exposures:
 
-```
+```python
+import json
+
 with open('data.json') as f:    
     data = json.load(f)
 
@@ -109,6 +111,8 @@ exposures = [night['exposures'] for night in data.items() if night['night']=='20
 Look up for a specific expid in the QA HDS and return a list of cameras:
 
 ```python
+import json
+
 with open('data.json') as f:    
     data = json.load(f)
 
