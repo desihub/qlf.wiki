@@ -16,7 +16,7 @@ Example: [dc17a2_qa.json](http://portal.nersc.gov/project/desi/users/xavier/QA/d
 
 Example: [qa-snr-r0-00000000.yaml](http://portal.nersc.gov/project/desi/users/govinda/20160816/qa-snr-r0-00000000.yaml)
 
-- One thing that is interesting for QLF is to merge the individual QA outputs of the Quick Look pipeline, initially split by QA metric, into a single file per camera. Doing so, the hierarchy of metrics and pipelines stages is preserved (see below).
+- One thing that is interesting for QLF is to merge the individual QA outputs of the Quick Look pipeline, initially split by QA metric, into a single file per camera. Doing so, in the present proposal the hierarchy of metrics and pipelines stages is preserved (see below).
 
 - Also, we should be able to merge the individual Quick Look QA outputs split per camera into a single file containing results for several exposures and nights (Bob: is this required? do you see an use case for that?)
 
