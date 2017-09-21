@@ -1,6 +1,6 @@
 ## Disclaimer
 
-This is very preliminar and the code presented was not tested, but still it presents the idea. We expect to iterate with the online and offline pipeline groups and converge to a final proposal.
+This is very preliminar and was not tested, but still it presents the idea. We expect to iterate with the online and offline pipeline groups and converge to a final proposal.
 
 ## Motivation
 
