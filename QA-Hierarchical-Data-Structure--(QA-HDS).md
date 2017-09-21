@@ -87,6 +87,8 @@ If we use this format for both the online and offline pipelines QLF can ingest t
 
 Iterating onver the data structure
 
+For the offline case where we have several `nights`, `exposures` and `cameras` this can be more involved but below we present other ways to get data for especific `nights` or `exposures`.
+
 ```python
 import json
 
@@ -99,6 +101,21 @@ for night in data['nights']:
             for stage in camera['stages']:
                  for metric in stage['metrics']:
                      pass
+```
+
+For the online case, since we have just one night, one exposure and one camera its easy to access the data for that particular camera. 
+
+```python
+import json
+
+with open('data.json') as f:    
+    data = json.load(f)
+
+camera = data['nights'][0]['exposures'][0]['cameras'][0]
+
+for stage in camera['stages']:
+    print(stage['metrics'])
+
 ```
 
 Look up for a specific night in the QA HDS and return a list of exposures:
