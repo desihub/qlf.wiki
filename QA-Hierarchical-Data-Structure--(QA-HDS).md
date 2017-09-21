@@ -111,6 +111,11 @@ import json
 with open('data.json') as f:    
     data = json.load(f)
 
+exposure = data['nights'][0]['exposures'][0]
+
+print(exposure['expid'])
+print(exposure['flavor'])
+
 camera = data['nights'][0]['exposures'][0]['cameras'][0]
 
 for stage in camera['stages']:
