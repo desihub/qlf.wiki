@@ -20,6 +20,8 @@ Example: [qa-snr-r0-00000000.yaml](http://portal.nersc.gov/project/desi/users/go
 
 - Also, we should be able to merge the individual Quick Look QA outputs split per camera into a single file containing results for several exposures and nights (Bob: is this required? do you see an use case for that?)
 
+- One thing that is not clear to me is regarding the data arrays. In Quick Look we store data arrays (with information for each target or fiber) in the QA outputs how is this done in the offline pipeline? I guess we should uniformize this aspect too, right?
+
 Despite the diferences between the offline and online cases, we can imagine a data format that can work for both and from which QLF can operate. 
 
 ## Proposal
