@@ -14,6 +14,7 @@ For reference, here is the code used in Quick Reduce/SISPI integration:
 
 ```python
 import SISPIlib.exposure as exposure
+from qr import ingest_exposure_short
 
 # We discover the last expid
 
