@@ -2,7 +2,7 @@
 
 ICS will provide a python module called `ICSInterface` to query the `exposureDB`.
 
-We have two methods, one to return summary information for the latest exposure or for a range of exposures:
+We have three methods, the first one to return summary information for the latest exposure or for a range of exposures:
 
 ```python
 ICSInterface.get_exposure_summary(data_range=None, expid_range=None, require_data_written=True)
@@ -37,7 +37,7 @@ this method returns a dictionary with the following keys (corresponding to the d
 - data_location (ICS file system path, it is not decided yet if it will be readable by other subsystems)
 ```
 
-and another method to get the files associated to an exposure, the destination can be provided by us (if ICS does the copy) or we the `data_location` field to execute `rsync` on our side.
+there's another method to get the files associated to an exposure, the destination can be provided by us (if ICS does the copy) or we the `data_location` field to execute `rsync` on our side.
 
 ``` python
 ICSInterface.get_exposure_files(expid, dest=None, file_class = ['spectro', 'fibermap'], overwrite=True)
@@ -65,4 +65,16 @@ List of files and classes returned:
 * ETC summary (etc)
 
 NOTE: calibration files needed to run QL pipeline are not provided from ICS, we must generate them and put in some directory configured at `qlf.cfg`.
+
+and a third method can be used to register alarms so that they are displayed at the ICS Observer Console:
+
+```python
+
+ICSInterface.alarm(self, message, level='EVENT', **kwargs) 
+    """ 
+    Send an alarm to DOS
+    The message will be recorded in the alarm database and the observer will be notified if an instance is running
+    The kwargs dictionary is passed on to the DOS alarm call and includes optional parameters such as id, logbook, email etc
+     """
+```
 
