@@ -40,11 +40,12 @@ this method returns a dictionary with the following keys (corresponding to the d
 and another method to get the files associated to an exposure, the destination can be provided by us (if ICS does the copy) or we the `data_location` field to execute `rsync` on our side.
 
 ``` python
-ICSInterface.get_exposure_files(expid, dest=None, overwrite=True)
+ICSInterface.get_exposure_files(expid, dest=None, file_class = ['spectro', 'fibermap'], overwrite=True)
         """
         Input Arguments:
             expid (required)
             dest (optional, directory to copy data to, if given)
+            file_class (list of file classes to copy)
             overwrite (default True; if True, and destination, copy files on top of existing)
         Output:
             file_path (either ours on NSF or dest after copy)
@@ -53,8 +54,12 @@ ICSInterface.get_exposure_files(expid, dest=None, overwrite=True)
         """
 ```
 
-List of files returned (TBD)
+List of files and classes returned:
 
-- Exposure (a single file with 30 HDUs)
-- Calibration files (Fiber flat, Arc exposures, etc)
-
+* Multi-Ext. FITS for all Spectrograph CCDs * Header incl. most of exposure DB info (spectro)
+* MEF for all Guider images (guider)
+* MEF for all SKY camera images (sky)
+* MEF for all FVC images (fvc)
+* MEF for all Focus images (focus)
+* NFS input + Fiber map fits file (fibermap)
+* ETC summary (etc)
