@@ -40,12 +40,12 @@ this method returns a dictionary with the following keys (corresponding to the d
 there's another method to get the files associated to an exposure, the destination can be provided by us (if ICS does the copy) or we the `data_location` field to execute `rsync` on our side.
 
 ``` python
-ICSInterface.get_exposure_files(self, expid, dest=None, file_class = ['spectro', 'fibermap'], overwrite=True)
+ICSInterface.get_exposure_files(self, expid, dest=None, file_class = ['desi', 'fibermap'], overwrite=True)
         """
         Input Arguments:
             expid (required)
             dest (optional, directory to copy data to, if given)
-            file_class (list of file classes to copy)
+            file_class (list of file classes to copy can be desi, guider, sky, fvc, focus or fibermap)
             overwrite (default True; if True, and destination, copy files on top of existing)
         Output:
             file_path (either ours on NSF or dest after copy)
