@@ -66,11 +66,11 @@ NOTE: we looked at a file the QL(F) team uses that comes from some simulation. I
 
 `focus-EXPID.fits.fz` - MEF FITS file for the images from the 4 focus GFAs. As for the guider, the number of extensions, i.e. GFA exposures per desi exposure will be variable.
 
-`sky-00032991.fits.fz` - MEF FITS file with all sky camera (full frame or centroid information - tbd by David Kirkby) for this exposure.
+`sky-EXPID.fits.fz` - MEF FITS file with all sky camera (full frame or centroid information - tbd by David Kirkby) for this exposure.
 
-`etc-00032991.fits` - FITS table with the ETC outputs (s/n, seeing, transparency, skylevel) during this desi exposure (the number of rows in this table should be the same as the number of sky camera exposures).
+`etc-EXPID.fits` - FITS table with the ETC outputs (s/n, seeing, transparency, skylevel) during this desi exposure (the number of rows in this table should be the same as the number of sky camera exposures).
 
-`acquisition-00032991.fits` - MEF FITS file with the acquisition image from the 6 guider GFAs (the one at the beginning of the positioner loop we use to do the astrometry). We keep the option open to reaqcuire in which case 
+`acquisition-EXPID.fits` - MEF FITS file with the acquisition image from the 6 guider GFAs (the one at the beginning of the positionner loop we use to do the astrometry). We keep the option open to reaqcuire in which case 
 
 (*) We need to add these files to the datamodel, probably extending the [gfa-EXPID](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/gfa-EXPID.html) description.
 
