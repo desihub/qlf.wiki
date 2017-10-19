@@ -5,7 +5,7 @@ ICS will provide a python module called [ICSInterface](https://desi.lbl.gov/trac
 We have three methods, the first one to return summary information for the latest exposure or for a range of exposures:
 
 ```python
-ICSInterface.get_exposure_summary(self, data_range=None, expid_range=None, require_data_written=True)
+ICSInterface.get_exposure_summary(self, date_range=None, expid_range=None, require_data_written=True)
         """
         Input Arguments:
             date_range - tuple with low and high datetime object. Timestamp is when data_written was updated. if "last" instead of tuple, only return newest
