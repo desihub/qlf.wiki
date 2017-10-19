@@ -1,4 +1,4 @@
-We have to evaluate QLF performance on different machines to have a better understanding of the hardware needs. It is likely that we'll not have a 32 cores machine in production (Klaus).
+We have to evaluate QLF performance on different machines to have a better understanding of the hardware needs. It is likely that we'll not have a 32 cores machine in production (The ICS team is looking at machines similar to DELL's PowerEdge R640 (or 740) with the latest generation of Intel SkyLake processors. With 2 sockets the core count will be around 16 - 24 (depending on the processor chip)).
 
 At LIneA we have a variety of machines that can be used to execute some tests, for example:
 
