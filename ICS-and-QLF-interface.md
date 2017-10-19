@@ -1,11 +1,11 @@
 ![ICS QLF interface](https://raw.githubusercontent.com/desihub/qlf/master/docs/ics_qlf.png "ICS QLF interface")
 
-ICS will provide a python module called `ICSInterface` to query the `exposureDB`.
+ICS will provide a python module called [ICSInterface](https://desi.lbl.gov/trac/browser/code/online/QLFInterface/trunk/python/QLFInterface/ICSInterface.py) to query the `exposureDB`.
 
 We have three methods, the first one to return summary information for the latest exposure or for a range of exposures:
 
 ```python
-ICSInterface.get_exposure_summary(data_range=None, expid_range=None, require_data_written=True)
+ICSInterface.get_exposure_summary(self, data_range=None, expid_range=None, require_data_written=True)
         """
         Input Arguments:
             date_range - tuple with low and high datetime object. Timestamp is when data_written was updated. if "last" instead of tuple, only return newest
@@ -40,7 +40,7 @@ this method returns a dictionary with the following keys (corresponding to the d
 there's another method to get the files associated to an exposure, the destination can be provided by us (if ICS does the copy) or we the `data_location` field to execute `rsync` on our side.
 
 ``` python
-ICSInterface.get_exposure_files(expid, dest=None, file_class = ['spectro', 'fibermap'], overwrite=True)
+ICSInterface.get_exposure_files(self, expid, dest=None, file_class = ['spectro', 'fibermap'], overwrite=True)
         """
         Input Arguments:
             expid (required)
