@@ -8,22 +8,22 @@ ICSInterface.get_exposure_summary(data_range=None, expid_range=None, require_dat
 
 this method returns a dictionary with the following keys (corresponding to the database column names, not necessarily identical to the FITS header keys):
 ```
-* expid
-* skyra (telra)
-* skydec (teldec) 
-* exptime 
-* program (dark, grey, bright)
-* tile_id (tile) 
-* exptype (or flavor?) 
-* date (dateobs) (UTC)
-* night (*)
-* seeing
-* airmass
-* transparency
-* skylevel
-* s2n
-* data_written (flag defining that the data is ready to be used)
-* data_location (ICS file system path, it is not decided yet if it will be readable by other subsystems)
+- expid
+- skyra (telra)
+- skydec (teldec) 
+- exptime 
+- program (dark, grey, bright)
+- tile_id (tile) 
+- exptype (or flavor?) 
+- date (dateobs) (UTC)
+- night (*)
+- seeing
+- airmass
+- transparency
+- skylevel
+- s2n
+- data_written (flag defining that the data is ready to be used)
+- data_location (ICS file system path, it is not decided yet if it will be readable by other subsystems)
 ```
 * TODO: discuss definition of night
 
