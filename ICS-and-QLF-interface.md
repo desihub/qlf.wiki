@@ -45,7 +45,7 @@ ICSInterface.get_exposure_files(self, expid, dest=None, file_class = ['desi', 'f
         Input Arguments:
             expid (required)
             dest (optional, directory to copy data to, if given)
-            file_class (list of file classes to copy can be desi, guider, sky, fvc, focus or fibermap)
+            file_class (list of file classes to copy can be desi, guider, acquisition, sky, fvc, focus or fibermap)
             overwrite (default True; if True, and destination, copy files on top of existing)
         Output:
             file_path (either ours on NSF or dest after copy)
@@ -57,16 +57,17 @@ ICSInterface.get_exposure_files(self, expid, dest=None, file_class = ['desi', 'f
 List of files and classes returned, the class is also used as the file prefix.
 
 * [MEF FITS file for all spectrograph CCDs](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/desi-EXPID.html) (30)  (`desi`)
-* MEF FITS file for all Guider images (`guider`) *
+* MEF FITS file for all Guider camera images  (`acquisition`)
+* MEF FITS file for all Guider camera images (`guider`) *
 * MEF FITS file for all SKY camera images (`sky`) *
-* MEF FITS file for all FVC images (`fvc`) *
-* MEF FITS file for all Focus images (`focus`) *
+* MEF FITS file for all FVC camera images (`fvc`) *
+* MEF FITS file for all Focus camera images (`focus`) *
 * [NFS input + Fiber map FITS file](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/fibermap-EXPID.html) (`fibermap`)  
 * ETC summary (etc)
 
 (*) We need to add these files to the datamodel, probably extending the [gfa-EXPID](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/gfa-EXPID.html) description.
 
-NOTE: calibration files needed to run QL pipeline are not provided from ICS, we must generate them and put in some directory configured at `qlf.cfg`.
+NOTE: calibration files needed to run the QL pipeline are not provided by ICS, someone must generate and put them in the directory configured at `qlf.cfg`.
 
 and a third method can be used to register alarms so that they are displayed at the ICS Observer Console:
 
