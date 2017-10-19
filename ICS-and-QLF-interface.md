@@ -56,10 +56,13 @@ ICSInterface.get_exposure_files(expid, dest=None, file_class = ['spectro', 'fibe
 
 List of files and classes returned:
 
-* Multi-Ext. FITS for all Spectrograph CCDs * Header incl. most of exposure DB info (spectro)
+* MEF FITS for all spectrograph CCDs (30)  (spectro)
 * MEF for all Guider images (guider)
 * MEF for all SKY camera images (sky)
 * MEF for all FVC images (fvc)
 * MEF for all Focus images (focus)
 * NFS input + Fiber map fits file (fibermap)
 * ETC summary (etc)
+
+NOTE: calibration files needed to run QL pipeline are not provided from ICS, we must generate them and put in some directory configured at `qlf.cfg`.
+
