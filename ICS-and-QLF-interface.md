@@ -64,7 +64,7 @@ List of files and classes returned, the class is also used as the file prefix.
 * [NFS input + Fiber map FITS file](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/fibermap-EXPID.html) (`fibermap`)  
 * ETC summary (etc)
 
-(*) We need to add these files to the datamodel, probably extending the [gfa-EXPID] description (http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/gfa-EXPID.html)
+(*) We need to add these files to the datamodel, probably extending the [gfa-EXPID](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/gfa-EXPID.html) description.
 
 NOTE: calibration files needed to run QL pipeline are not provided from ICS, we must generate them and put in some directory configured at `qlf.cfg`.
 
