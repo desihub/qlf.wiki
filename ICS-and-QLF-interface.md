@@ -54,16 +54,23 @@ ICSInterface.get_exposure_files(self, expid, dest=None, file_class = ['desi', 'f
         """
 ```
 
-List of files and classes returned, the class is also used as the file prefix.
+List of files returned, the class used to identify the file is also used as the file prefix.
 
-* [MEF FITS file for all spectrograph CCDs](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/desi-EXPID.html) (30)  (`desi`)
-* MEF FITS file for all Guider camera images  (`acquisition`)
-* MEF FITS file for all Guider camera images (`guider`) *
-* MEF FITS file for all SKY camera images (`sky`) *
-* MEF FITS file for all FVC camera images (`fvc`) *
-* MEF FITS file for all Focus camera images (`focus`) *
-* [NFS input + Fiber map FITS file](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/fibermap-EXPID.html) (`fibermap`)  
-* ETC summary (etc)
+[`desi-EXPID.fits.fz`](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/desi-EXPID.html) - MEF FITS file with the 30 CCD extension and a table with spectrograph data.
+
+[`fibermap-EXPID.fits`](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/fibermap-EXPID.html) -  FITS table that includes information from the input tile file we get from the NFS and includes the fiber positioner data from the ICS  (e.g. your x_target, y_target, x_fvcobs, y_fvcobs etc)
+
+NOTE: we looked at a file the QL(F) team uses that comes from some simulation. It appears that some information is duplicated and Kyle will go through this and come up with a format for both the tile file and this fibermap file. One request I expressed was to rename x_fvcobs to x_obs (keep fvc out of this because you want the coordinates in the focal plane, not the fvc pixel plane)
+
+`guider-EXPID.fits.fz` - MEF FITS file with all guider (full frame) exposures from the 6 guider GFAs for this exposure.
+
+`focus-EXPID.fits.fz` - MEF FITS file for the images from the 4 focus GFAs. As for the guider, the number of extensions, i.e. GFA exposures per desi exposure will be variable.
+
+`sky-00032991.fits.fz` - MEF FITS file with all sky camera (full frame or centroid information - tbd by David Kirkby) for this exposure.
+
+`etc-00032991.fits` - FITS table with the ETC outputs (s/n, seeing, transparency, skylevel) during this desi exposure (the number of rows in this table should be the same as the number of sky camera exposures).
+
+`acquisition-00032991.fits` - MEF FITS file with the acquisition image from the 6 guider GFAs (the one at the beginning of the positioner loop we use to do the astrometry). We keep the option open to reaqcuire in which case 
 
 (*) We need to add these files to the datamodel, probably extending the [gfa-EXPID](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/gfa-EXPID.html) description.
 
