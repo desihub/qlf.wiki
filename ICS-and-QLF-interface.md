@@ -1,4 +1,4 @@
-[[/docs/ics_qlf.png]]
+[docs/ics_qlf.png]
 
 ICS will provide a python module called `ICSInterface` to query the `exposureDB`.
 
