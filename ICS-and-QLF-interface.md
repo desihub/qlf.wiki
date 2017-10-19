@@ -75,6 +75,6 @@ ICSInterface.alarm(self, message, level='EVENT', **kwargs)
     Send an alarm to DOS
     The message will be recorded in the alarm database and the observer will be notified if an instance is running
     The kwargs dictionary is passed on to the DOS alarm call and includes optional parameters such as id, logbook, email etc
-     """
+    """
 ```
 
