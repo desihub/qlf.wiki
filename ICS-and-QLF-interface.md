@@ -27,7 +27,7 @@ this method returns a dictionary with the following keys (corresponding to the d
 - tile_id (tile) 
 - exptype (or flavor?) 
 - date (dateobs) (UTC)
-- night (YYYMMDD) new field in the database, use that to have the same definition of night.
+- night (YYYYMMDD) new field in the database, use that to have the same definition of night.
 - seeing
 - airmass
 - transparency
