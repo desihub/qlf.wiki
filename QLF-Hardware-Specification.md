@@ -76,7 +76,7 @@ Capabilities:
 Memory
 
 ```
-free -h
+> free -h
               total        used        free      shared  buff/cache   available
 Mem:           125G        382M         15G         36M        109G        124G
 Swap:          127G          4K        127G
