@@ -1,4 +1,4 @@
-Machine available at LBNL (`desidev.lbnl.gov`)
+Machine we use at LBNL (`desidev.lbnl.gov`) where we process 30 cameras in 8 min (QLF v0.5)
 
 CPU
 ```
