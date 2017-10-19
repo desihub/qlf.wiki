@@ -56,13 +56,15 @@ ICSInterface.get_exposure_files(self, expid, dest=None, file_class = ['spectro',
 
 List of files and classes returned:
 
-* MEF FITS for all spectrograph CCDs (30)  (spectro)
-* MEF for all Guider images (guider)
-* MEF for all SKY camera images (sky)
-* MEF for all FVC images (fvc)
-* MEF for all Focus images (focus)
-* NFS input + Fiber map fits file (fibermap)
+* [MEF FITS for all spectrograph CCDs](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/desi-EXPID.html) (30)  (desi)
+* MEF for all Guider images (guider) *
+* MEF for all SKY camera images (sky) *
+* MEF for all FVC images (fvc) *
+* MEF for all Focus images (focus) *
+* [NFS input + Fiber map fits file](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/fibermap-EXPID.html) (fibermap)  
 * ETC summary (etc)
+
+(*) We need to add these files to the datamodel, probably extending the [gfa-EXPID](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/gfa-EXPID.html)
 
 NOTE: calibration files needed to run QL pipeline are not provided from ICS, we must generate them and put in some directory configured at `qlf.cfg`.
 
@@ -73,6 +75,7 @@ and a third method can be used to register alarms so that they are displayed at 
 ICSInterface.alarm(self, message, level='EVENT', **kwargs) 
     """ 
     Send an alarm to DOS
+    Input 
     The message will be recorded in the alarm database and the observer will be notified if an instance is running
     The kwargs dictionary is passed on to the DOS alarm call and includes optional parameters such as id, logbook, email etc
     """
