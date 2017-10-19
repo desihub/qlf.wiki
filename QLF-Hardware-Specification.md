@@ -1,4 +1,13 @@
-Machine we use at LBNL (`desidev.lbnl.gov`) where we process 30 cameras in 8 min (QLF v0.5)
+We have to evaluate QLF performance on different machines to have a better understanding of the hardware needs. It is likely that we'll not have a 32 cores machine in production (Klaus).
+
+At LIneA we have a variety of machines that can be used to execute some tests, for example:
+
+- DELL PowerEdge R720 with 24 cores (w/ hyperthreading) and 64G of memory (srvdatatransfer)
+- DELL PowerEdge R620 (despgpool 3, 4)
+- SGI IS5600 with 24 cores (w/ hyperthreading) and 64G of memory (ms04)
+- Another server with 40 cores (w/ hyperthreading) and 126GB (desdb6)
+
+Machine that we use at LBNL (`desidev.lbnl.gov`), here we process 30 cameras in 8 min (QLF v0.5)
 
 CPU
 ```
