@@ -56,12 +56,12 @@ ICSInterface.get_exposure_files(self, expid, dest=None, file_class = ['spectro',
 
 List of files and classes returned, the class is also used as the file prefix.
 
-* [MEF FITS file for all spectrograph CCDs](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/desi-EXPID.html) (30)  (desi)
-* MEF FITS file for all Guider images (guider) *
-* MEF FITS file for all SKY camera images (sky) *
-* MEF FITS file for all FVC images (fvc) *
-* MEF FITS file for all Focus images (focus) *
-* [NFS input + Fiber map FITS file](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/fibermap-EXPID.html) (fibermap)  
+* [MEF FITS file for all spectrograph CCDs](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/desi-EXPID.html) (30)  (`desi`)
+* MEF FITS file for all Guider images (`guider`) *
+* MEF FITS file for all SKY camera images (`sky`) *
+* MEF FITS file for all FVC images (`fvc`) *
+* MEF FITS file for all Focus images (`focus`) *
+* [NFS input + Fiber map FITS file](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/fibermap-EXPID.html) (`fibermap`)  
 * ETC summary (etc)
 
 (*) We need to add these files to the datamodel, probably extending the [gfa-EXPID](http://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_DATA/NIGHT/gfa-EXPID.html)
