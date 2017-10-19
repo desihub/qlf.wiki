@@ -53,7 +53,7 @@ ICSInterface.get_exposure_files(expid, dest=None, overwrite=True)
         """
 ```
 
-List of files returned:
+List of files returned (TBD)
 
 - Exposure (a single file with 30 HDUs)
 - Calibration files (Fiber flat, Arc exposures, etc)
