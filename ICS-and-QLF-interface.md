@@ -29,7 +29,7 @@ this method returns a dictionary with the following keys (corresponding to the d
 - tile_id (tile) 
 - exptype (or flavor?) 
 - date (dateobs) (UTC)
-- night (*)
+- night (YYYMMDD) new field in the database, use that to have the same definition of night.
 - seeing
 - airmass
 - transparency
@@ -38,7 +38,6 @@ this method returns a dictionary with the following keys (corresponding to the d
 - data_written (flag defining that the data is ready to be used)
 - data_location (ICS file system path, it is not decided yet if it will be readable by other subsystems)
 ```
-* TODO: discuss definition of night
 
 and another method to get the files associated to an exposure, the destination can be provided by us (if ICS does the copy) or we the `data_location` field to execute `rsync` on our side.
 
