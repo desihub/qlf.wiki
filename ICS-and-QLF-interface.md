@@ -1,6 +1,6 @@
 
 
-![ICS QLF interface](https://github.com/desihub/qlf/blob/master/docs/ics_qlf.png)
+![ICS QLF interface](/qlf/docs/ics_qlf.png)
 
 ICS will provide a python module called `ICSInterface` to query the `exposureDB`.
 
