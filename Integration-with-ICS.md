@@ -7,7 +7,7 @@ ICSInterface.get_exposure_summary(data_range=None, expid_range=None, require_dat
 ```
 
 this method returns a dictionary with the following keys (corresponding to the database column names, not necessarily identical to the FITS header keys):
-
+```
 * expid
 * skyra (telra)
 * skydec (teldec) 
@@ -24,7 +24,7 @@ this method returns a dictionary with the following keys (corresponding to the d
 * s2n
 * data_written (flag defining that the data is ready to be used)
 * data_location (ICS file system path, it is not decided yet if it will be readable by other subsystems)
-
+```
 * TODO: discuss definition of night
 
 and another method to get the files associated to an exposure, the destination can be provided by us (if ICS does the copy) or we the `data_location` field to execute `rsync` on our side.
