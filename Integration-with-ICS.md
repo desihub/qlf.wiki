@@ -1,6 +1,6 @@
 
 
-![ICS QLF interface](qlf/docs/ics_qlf.png)
+![ICS QLF interface](https://github.com/desihub/qlf/docs/ics_qlf.png)
 
 ICS will provide a python module called `ICSInterface` to query the `exposureDB`.
 
@@ -8,6 +8,15 @@ We have two methods, one to return summary information for the latest exposure o
 
 ```python
 ICSInterface.get_exposure_summary(data_range=None, expid_range=None, require_data_written=True)
+        """
+        Input Arguments:
+            date_range - tuple with low and high datetime object. Timestamp is when data_written was updated. if "last" instead of tuple, only return newest
+            expid_range - tuple with low and high. If one is None, only use one expid. if "last" instead of tuple, only return newest
+            require_data_written - default True. If True, only return exposures where all data is on disk
+        Output:
+            list of dictionaries with exposure summary. Might be empty.
+        Raise exception if no range given, or if two ranges given
+        """
 ```
 
 this method returns a dictionary with the following keys (corresponding to the database column names, not necessarily identical to the FITS header keys):
@@ -35,6 +44,16 @@ and another method to get the files associated to an exposure, the destination c
 
 ``` python
 ICSInterface.get_exposure_files(expid, dest=None, overwrite=True)
+        """
+        Input Arguments:
+            expid (required)
+            dest (optional, directory to copy data to, if given)
+            overwrite (default True; if True, and destination, copy files on top of existing)
+        Output:
+            file_path (either ours on NSF or dest after copy)
+        Exception if data_written boolean in exposure database is False
+        All other errors also raise exception
+        """
 ```
 
 List of files returned:
