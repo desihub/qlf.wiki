@@ -37,7 +37,7 @@ this method returns a dictionary with the following keys (corresponding to the d
 - data_location (ICS file system path, it is not decided yet if it will be readable by other subsystems)
 ```
 
-there's another method to get the files associated to an exposure, the destination can be provided by us (if ICS does the copy) or we use the `data_location` field to execute the copy (e.g. `rsync`) on our side.
+there's another method to get the files associated to an exposure, the destination can be provided by us (then ICS does the copy) or we use the `file_path` returned to execute the copy (e.g, `rsync`) on our side.
 
 ``` python
 ICSInterface.get_exposure_files(self, expid, dest=None, file_class = ['desi', 'fibermap'], overwrite=True)
