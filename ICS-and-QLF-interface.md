@@ -48,7 +48,7 @@ ICSInterface.get_exposure_files(self, expid, dest=None, file_class = ['desi', 'f
             file_class (list of file classes to copy can be desi, guider, acquisition, sky, fvc, focus or fibermap)
             overwrite (default True; if True, and destination, copy files on top of existing)
         Output:
-            file_path (either ours on NSF or dest after copy)
+            file_path (either ours on NFS or dest after copy)
         Exception if data_written boolean in exposure database is False
         All other errors also raise exception
         """
