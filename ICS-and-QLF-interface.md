@@ -1,4 +1,4 @@
-![ICS QLF interface](https://raw.githubusercontent.com/desihub/qlf/blob/mergeQA/docs/ics_qlf.png "ICS QLF interface")
+![ICS QLF interface](https://raw.githubusercontent.com/desihub/qlf/mergeQA/docs/ics_qlf.png "ICS QLF interface")
 
 
 ICS will provide a python module called [ICSInterface](https://desi.lbl.gov/trac/browser/code/online/QLFInterface/trunk/python/QLFInterface/ICSInterface.py) to query the `exposureDB`.
