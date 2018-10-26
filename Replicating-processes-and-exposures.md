@@ -1,15 +1,10 @@
 You can replicate a base process or generate exposures based on the last exposure on the database changing only RA and DEC following this steps
 
-1. Enter the container `docker exec -it backend_qlf_1 bash`
-2. Change `framework/bin/generate_mock_data.py` to generate esposures or processes based on a previous one
+1. Enter the container `docker exec -it qlf_app_1 bash`
+2. Execute the generate_mock_data.py script in backend/framework/bin selecting the base night, number of days and number of exposures per day.
 
-Generate exposures:
-```python
-MockData().generate_exposure()
+Example generating 3 days with 5 exposures starting at night 20190101
+
+```shell 
+python generate_mock_data.py 20190101 --days 3 --exps 5
 ```
-Generate 100 processes based on process_id 3 (you have to have at least one process on the database):
-```python
-for i in range(100):
-    MockData().generate_process(3)
-```
-3. Run `python framework/bin/generate_mock_data.py`
