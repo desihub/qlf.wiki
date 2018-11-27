@@ -1,10 +1,35 @@
-Example docker-compose.yml deployment file:
+_Example based on felipelm account at NERSC_
+## Build Locally and Push
+
+_framework/.env_ edit:
+
+```
+REACT_APP_OFFLINE=true
+REACT_APP_VERSION=v0.6.0
+```
+
+Frontend build and push:
+
+```
+./start.sh build
+docker tag qlf_nginx:latest registry.spin.nersc.gov/felipelm/nginx:1.6
+docker push registry.spin.nersc.gov/felipelm/nginx:1.6
+```
+
+Backend build and push:
+_make sure you have docker-compose.yml in your qlf folder and removed backend/spectro folder_
+```
+docker-compose up app
+docker tag qlf_app:latest registry.spin.nersc.gov/felipelm/qlf_backend:1.5
+docker push registry.spin.nersc.gov/felipelm/qlf_backend:1.5
+```
+Example _docker-compose.yml_ deployment file:
 
 ```
 version: '2'
 services:
   app:
-    image: registry.spin.nersc.gov/felipelm/qlf_backend:1.4
+    image: registry.spin.nersc.gov/felipelm/qlf_backend:1.5
     user: 75605:58102
     environment:
       - LOGS_DIRECTORY=False
@@ -16,7 +41,7 @@ services:
       - EMAIL_HOST=localhost
       - EMAIL_PORT=25
       - EMAIL_HELPDESK=LIneA Science Server <helpdesk@linea.gov.br>
-      - UPDATE_DEPENDENCIES=False # run conda and pip install when starting container
+      - UPDATE_DEPENDENCIES=False
       - RUN_DB_MIGRATIONS=False
       - POSTGRES_PASSWORD_FILE=/run/secrets/qlf-db-pw
       - POSTGRES_USER=quicklook
@@ -24,10 +49,10 @@ services:
       - POSTGRES_PORT=60042
       - POSTGRES_OPTIONS=-c search_path=qlf
       - DB_NAME=db.replicator.dev-cattle.stable.spin.nersc.org
-      - PIPELINE_ARMS=b # e.g. b,r,z
+      - PIPELINE_ARMS=b
       - PIPELINE_SPECTROGRAPHS=0 # e.g. 0,1,2,3,4,5,6,7,8,9
-      - PIPELINE_LOGLEVEL=INFO # e.g. DEBUG, INFO, WARNING or ERROR
-      - PIPELINE_MAX_WORKERS=0 # maximum workers running at the same time (0 for unlimited)
+      - PIPELINE_LOGLEVEL=INFO
+      - PIPELINE_MAX_WORKERS=0
       - PIPELINE_DELAY=20
     working_dir: /app/
     ports:
@@ -42,7 +67,7 @@ services:
       source: db.qlf.qlf_db_pw 
       target: qlf-db-pw
   web:
-    image: registry.spin.nersc.gov/felipelm/nginx:1.5
+    image: registry.spin.nersc.gov/felipelm/nginx:1.6
     ports:
       - "60049:8080"
     user: 75605:58102
@@ -55,3 +80,30 @@ secrets:
   db.qlf.qlf_db_pw:
     external: true
 ```
+
+## Rancher Deploy
+
+_you must be inside the docker-compose.yml directory_
+
+e.g. `cd /global/project/projectdirs/desi/users/felipelm/qlf`
+
+Configure the environment
+
+```
+export RANCHER_ENVIRONMENT=sandbox
+module load spin
+```
+
+Change docker-compose.yml to the appropriate version and deploy using:
+
+```
+rancher up -d --upgrade --confirm-upgrade
+```
+
+To get the endpoint assigned run:
+
+```
+rancher inspect qlf/web | jq '.publicEndpoints'
+```
+
+_takes about 15 minutes to update the deployment DNS_
