@@ -5,10 +5,10 @@ _framework/.env_ edit:
 
 ```
 REACT_APP_OFFLINE=true
-REACT_APP_VERSION=v0.6.0
+REACT_APP_VERSION=v0.7.1
 ```
 
-Nginx conf (`nginx-proxy.conf`):
+Nginx conf (`frontend/nginx-proxy.conf`):
 
 ```nginx
 upstream api {
@@ -58,7 +58,7 @@ server {
 Frontend build and push:
 
 ```
-./start.sh build
+docker-compose build nginx
 docker tag qlf_nginx:latest registry.spin.nersc.gov/felipelm/nginx:1.6
 docker push registry.spin.nersc.gov/felipelm/nginx:1.6
 ```
