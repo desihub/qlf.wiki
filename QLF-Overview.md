@@ -14,6 +14,7 @@ Real-time app that controls and presents current system data
 - Monitor new exposures as they are discovered.
 - Clear logs and redux files
 - Realtime camera log monitoring
+- Processing alert box
 
 ## Processing History
 
@@ -41,7 +42,7 @@ Lists of all exposures available (and respective last QA results when processed)
  - They can be filtered by flavor, exposure start and end date.
  - It can be ordered by Exp Id, Tile ID, Obs date, Obs Time, RA, DEC, Exp Time.
 - QA column  :white_check_mark: (or :x:) for each exposure links to QA screen app (when process is available).
-- Inside the history tab is possible to reprocess a selected exposure and add it to the end of the pipeline processing queue by selecting and clicking *Submit*.
+*TODO:* Inside the history tab is possible to reprocess a selected exposure and add it to the end of the pipeline processing queue by selecting and clicking *Submit*.
 
 ## Afternoon Planning
 
@@ -70,6 +71,7 @@ Shows QA tests summary
 
 - Metrics Time Series plots for scalar metrics
   - Date range, metric, amplifier and camera selection filters
+- Tooltip to explain date period 
 
 ## Observing Conditions
 
@@ -78,6 +80,7 @@ Shows QA tests summary
 - Time series and regression plots for observing conditions attributes (airmass, sky brightness)
   - Date range, attribute and camera selection filters (Time Series)
   - Date range, attribute X axis, attribute Y axis and camera selection filters (Regression)
+- Tooltip to explain date period 
 
 ## Survey Reports
 
@@ -85,6 +88,7 @@ Shows QA tests summary
 
 - Observed footprint
   - Date range and program selection filters
+- Tooltip to explain date period 
 
 ## Configuration
 
