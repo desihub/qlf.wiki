@@ -66,7 +66,7 @@ docker push registry.spin.nersc.gov/felipelm/nginx:1.6
 Backend build and push:
 _make sure you have docker-compose.yml in your qlf folder and removed backend/spectro folder_
 ```
-docker-compose up app
+docker-compose build app
 docker tag qlf_app:latest registry.spin.nersc.gov/felipelm/qlf_backend:1.5
 docker push registry.spin.nersc.gov/felipelm/qlf_backend:1.5
 ```
