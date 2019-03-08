@@ -137,8 +137,18 @@ e.g. `cd /global/project/projectdirs/desi/users/felipelm/qlf`
 Configure the environment
 
 ```
-export RANCHER_ENVIRONMENT=sandbox
 module load spin
+```
+Sandbox
+
+```
+export RANCHER_ENVIRONMENT=sandbox
+```
+
+Production
+
+```
+export RANCHER_ENVIRONMENT=prod-cattle
 ```
 
 Change docker-compose.yml to the appropriate version and deploy using:
